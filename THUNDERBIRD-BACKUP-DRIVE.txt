@@ -1,0 +1,3 @@
+This file marks this drive as the Thunderbird backup drive.
+The "Backup Thunderbird" script looks for it to find the right drive.
+Please don't delete or rename it.
